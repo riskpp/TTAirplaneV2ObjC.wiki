@@ -5,3 +5,4 @@ This code is test of new MapKit framework API for rendering overlays.
 * Dashed line renderers via MapKit framework API, the manual method also exists in comments (drawMapRect)
 * Plane flight is pretty smooth becouse of using CADisplayLink instead of NSTimer scheduled on current RunLoop
 * Plane calculates it's direction angle and rotates according curve.
+* Plane size is independent of map zooming
